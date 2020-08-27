@@ -1,5 +1,5 @@
 ## Examples of Using Python with make utility
-### 1: Invoking Python script with user command line inputs
+#### 1: Invoking Python script with user command line inputs
 `run:` <br>
     `python manage.py runserver --host $(HOST) --port $(PORT)`
 

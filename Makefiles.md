@@ -1,3 +1,8 @@
+## Setting Variables
+
+* export WORKAREA := $(shell dirname $(realpath $(lastword $(MAKEFILE_LIST))))
+
+
 ## Examples of Using Python with make utility
 #### 1: Invoking Python script with user command line inputs
 `run:` <br>

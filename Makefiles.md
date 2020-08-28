@@ -4,3 +4,10 @@
     `python manage.py runserver --host $(HOST) --port $(PORT)`
 
 `$ make run HOST=127.0.0.1 PORT=8000`
+
+
+
+
+# References:
+
+* [Variables](https://ftp.gnu.org/old-gnu/Manuals/make-3.79.1/html_chapter/make_6.html)
